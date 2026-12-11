@@ -1,0 +1,148 @@
+# Russian translations for Django project.
+# This file is distributed under the same license as the Django project.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Django\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-07 12:00+0000\n"
+"PO-Revision-Date: 2026-12-07 12:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+# Django admin
+msgid "Django administration"
+msgstr "Администрирование Django"
+
+msgid "Log in"
+msgstr "Войти"
+
+msgid "Log out"
+msgstr "Выйти"
+
+msgid "Login"
+msgstr "Войти"
+
+msgid "Welcome,"
+msgstr "Добро пожаловать,"
+
+msgid "Username:"
+msgstr "Имя пользователя:"
+
+msgid "Password:"
+msgstr "Пароль:"
+
+msgid "Forgotten your password or username?"
+msgstr "Забыли пароль или имя пользователя?"
+
+msgid "Dashboard"
+msgstr "Панель управления"
+
+msgid "Site administration"
+msgstr "Управление сайтом"
+
+# Django core
+msgid "Yes"
+msgstr "Да"
+
+msgid "No"
+msgstr "Нет"
+
+msgid "Are you sure?"
+msgstr "Вы уверены?"
+
+msgid "Delete"
+msgstr "Удалить"
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Create"
+msgstr "Создать"
+
+msgid "Edit"
+msgstr "Редактировать"
+
+msgid "View"
+msgstr "Просмотр"
+
+msgid "Add"
+msgstr "Добавить"
+
+msgid "Change"
+msgstr "Изменить"
+
+msgid "History"
+msgstr "История"
+
+msgid "Actions"
+msgstr "Действия"
+
+msgid "and"
+msgstr "и"
+
+msgid "Unknown"
+msgstr "Неизвестно"
+
+msgid "Yes,No"
+msgstr "Да,Нет"
+
+# Form messages
+msgid "Please correct the error below."
+msgstr "Пожалуйста, исправьте ошибку ниже."
+
+msgid "Please correct the errors below."
+msgstr "Пожалуйста, исправьте ошибки ниже."
+
+msgid "This field is required."
+msgstr "Это поле обязательно для заполнения."
+
+msgid "This value must contain only letters, numbers, and underscores."
+msgstr "Это значение должно содержать только буквы, цифры и символ подчёркивания."
+
+msgid "Enter a valid email address."
+msgstr "Введите корректный email-адрес."
+
+# Auth
+msgid "Please enter your username and password."
+msgstr "Пожалуйста, введите ваше имя пользователя и пароль."
+
+msgid "Your account doesn't have access to this page."
+msgstr "Ваш аккаунт не имеет доступа к этой странице."
+
+msgid "Authentication backends are not configured."
+msgstr "Механизмы аутентификации не настроены."
+
+msgid "Username and password did not match."
+msgstr "Имя пользователя и пароль не совпадают."
+
+# Pagination
+msgid "of"
+msgstr "из"
+
+msgid "Page:"
+msgstr "Страница:"
+
+msgid "This page"
+msgstr "Эта страница"
+
+# Dates
+msgid "midnight"
+msgstr "полночь"
+
+msgid "morning"
+msgstr "утро"
+
+msgid "afternoon"
+msgstr "день"
+
+msgid "evening"
+msgstr "вечер"
+
+msgid "night"
+msgstr "ночь"

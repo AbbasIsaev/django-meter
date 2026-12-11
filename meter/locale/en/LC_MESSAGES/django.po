@@ -1,0 +1,90 @@
+# English translations for meter app.
+msgid ""
+msgstr ""
+"Project-Id-Version: 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-07 22:31+0300\n"
+"PO-Revision-Date: 2026-12-07 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: English\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: .\meter\admin.py:17 .\meter\admin.py:32
+msgid "Timestamps"
+msgstr "Timestamps"
+
+#: .\meter\models.py:9
+msgid "name"
+msgstr "Name"
+
+#: .\meter\models.py:10
+msgid "address"
+msgstr "Address"
+
+#: .\meter\models.py:11
+msgid "meter number"
+msgstr "Meter Number"
+
+#: .\meter\models.py:12 .\meter\models.py:36
+msgid "created at"
+msgstr "Created At"
+
+#: .\meter\models.py:13
+msgid "updated at"
+msgstr "Updated At"
+
+#: .\meter\models.py:16
+#, fuzzy
+#| msgid "subscriber"
+msgid "Subscriber"
+msgstr "Subscriber"
+
+#: .\meter\models.py:17
+msgid "Subscribers (Subscriber)"
+msgstr ""
+
+#: .\meter\models.py:27
+msgid "subscriber"
+msgstr "Subscriber"
+
+#: .\meter\models.py:28
+msgid "reading date"
+msgstr "Reading Date"
+
+#: .\meter\models.py:29
+msgid "value"
+msgstr "Value"
+
+#: .\meter\models.py:31
+msgid "consumption"
+msgstr "Consumption"
+
+#: .\meter\models.py:34
+msgid "Consumption calculated based on the previous reading."
+msgstr "Consumption calculated based on the previous reading."
+
+#: .\meter\models.py:39
+#, fuzzy
+#| msgid "meter reading"
+msgid "Meter reading"
+msgstr "Meter Reading"
+
+#: .\meter\models.py:40
+#, fuzzy
+#| msgid "meter readings"
+msgid "Meter readings (MeterReading)"
+msgstr "Meter Readings (MeterReading)"
+
+#: .\meter\serializers.py:41
+msgid "A reading for this subscriber on this date already exists."
+msgstr "A reading for this subscriber on this date already exists."
+
+#~ msgid "Contact"
+#~ msgstr "Contact"
+
+#~ msgid "subscribers"
+#~ msgstr "Subscribers"

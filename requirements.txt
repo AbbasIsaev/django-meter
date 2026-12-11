@@ -1,0 +1,9 @@
+Django==6.1.4
+django-command==2.2.0
+psycopg2==2.9.13
+djangorestframework==3.18.3
+django-filter==26.2
+celery[redis]==5.7.0
+redis==8.2.0
+flower==2.2.0
+requests==2.34.2
